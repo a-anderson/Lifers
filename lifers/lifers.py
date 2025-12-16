@@ -111,7 +111,7 @@ def main():
                 recent_obs_df = pd.DataFrame(recent_observations)
                 needs_df = recent_obs_df.loc[
                     ~recent_obs_df["speciesCode"].isin(unique_species)
-                ]
+                ].copy()
                 needs_df.reset_index(drop=True, inplace=True)
 
                 if needs_df.shape[0] > 0:
