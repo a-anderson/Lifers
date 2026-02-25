@@ -74,7 +74,7 @@ def main():
     csv_file = st.sidebar.file_uploader("Upload your lifelist CSV file", type=["csv"])
 
     find_button_pressed = st.sidebar.button(
-        "Find Species", type="primary", use_container_width=True
+        "Find Species", type="primary", width="stretch"
     )
 
     if find_button_pressed and csv_file is not None:
@@ -98,7 +98,7 @@ def main():
                         "Category",
                     ]
                 ],
-                use_container_width=True,
+                width="stretch",
                 hide_index=True,
             )
 
@@ -127,7 +127,7 @@ def main():
                             )
                         },
                         hide_index=True,
-                        use_container_width=True,
+                        width="stretch",
                     )
 
                     # Recent needs by location
@@ -186,7 +186,7 @@ def main():
                             location_data[
                                 ["Common Name", "Scientific Name", "Date", "Count"]
                             ],
-                            use_container_width=True,
+                            width="stretch",
                             hide_index=True,
                         )
                 else:
